@@ -6,9 +6,7 @@ The initial thought was to have a Linux utility that could be cross-compiled to 
 
 It will implement the following command line arguments
 
-
-    	    	
-    	    	-a, address to use
+-a, address to use
     	        -p, port to use
     	        -P, protocol to use tcp or udp
     	        -d, data file location Path to data file
@@ -16,4 +14,8 @@ It will implement the following command line arguments
     	        -h, this help information
     	        -v, Version info
     	        Example usage LinuxPOSDataBrodcaster -a 231.0.0.1 -p 20001 -P udp -d test.dat -l
+
+
+    	    	
+    	    	
 
