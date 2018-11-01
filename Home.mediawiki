@@ -2,7 +2,7 @@ Welcome to the LinuxPOSDataBroadcaster wiki!
 
 This is just a simple command line utility to send captured point of sale data over a network for the purpose of testing.
 
-The inital thought was to have a linux utility that could be cross-compiled to a Raspberri Pi to be used as a test device for other projects that are being worked on insted of using much more expensive device.
+The initial thought was to have a Linux utility that could be cross-compiled to a Raspberry Pi to be used as a test device for other projects that are being worked on instead of using much more expensive devices.
 
   
 
