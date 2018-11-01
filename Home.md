@@ -6,15 +6,15 @@ The initial thought was to have a Linux utility that could be cross-compiled to 
 
 It will implement the following command line arguments 
 
- _-a, I.P. Address to use_
- _-p, Port to use_
- _-P, Protocol to use tcp or udp_
- _-d, Data file location Path to data file_
- _-l, loop data file, Keep sending data in the data file until the EOF then repeat_
- _-h, Print this help file_
- _-v, echo Version Info_
+*  -a, I.P. Address to use_
+*  -p, Port to use_
+*  -P, Protocol to use tcp or udp_
+*  -d, Data file location Path to data file_
+*  -l, loop data file, Keep sending data in the data file until the EOF then repeat_
+*  -h, Print this help file_
+*  -v, echo Version Info_
 
- _Example usage LinuxPOSDataBroadcaster -a 231.0.0.1 -p 20001 -P udp -d test.dat -l_
+*  Example usage LinuxPOSDataBroadcaster -a 231.0.0.1 -p 20001 -P udp -d test.dat -l_
 
              	    	
 
