@@ -13,7 +13,7 @@ It will implement the following command line arguments
 *  -l, loop data file, Keep sending data in the data file until the EOF then repeat
 *  -h, Print this help file
 *  -v, echo Version Info
-
+*  -q, Quiet mode to prevent echoing program status when using & to put the program in the background
 *  Example usage posclientemu -a 231.0.0.1 -p 20001 -P udp -d test.dat -l
 
              	    	
