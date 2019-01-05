@@ -14,6 +14,7 @@ It will implement the following command line arguments
 *  -h, Print this help file
 *  -v, echo Version Info
 *  -q, Quiet mode to prevent echoing program status when using & to put the program in the background
+*  -R, Random delay between transmissions. For a more real-world testing.
 *  Example usage posclientemu -a 231.0.0.1 -p 20001 -P udp -d test.dat -l
 
              	    	
